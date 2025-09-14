@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘端端 - 演员介绍</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">刘端端</a>
+                <ul class="nav-links">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于</a></li>
+                    <li><a href="#works">作品</a></li>
+                    <li><a href="#gallery">图库</a></li>
+                    <li><a href="#contact">联系</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 - 已修改 -->
+    <section class="hero" id="home">
+        <!-- 幻灯片容器 -->
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: url('images/1.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/2.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/3.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/4.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/5.jpg');"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>刘端端</h1>
+            <p>演员 · 歌手 · 艺术创作者</p>
+            <a href="#about" class="btn">了解更多</a>
+        </div>
+        
+        <!-- 幻灯片控制按钮 -->
+        <div class="slide-controls">
+            <button class="slide-btn prev-btn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <div class="slide-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
+            </div>
+            
+            <button class="slide-btn next-btn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- 关于区域 -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>关于刘端端</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/6.jpg" alt="刘端端">
+                </div>
+                <div class="about-text">
+                    <h3>中国实力派演员</h3>
+                    <p>刘端端，1986年出生于北京，毕业于中央戏剧学院表演系，中国内地男演员、歌手、音乐制作人。</p>
+                    <p>他以其深厚的表演功底和独特的艺术气质在影视界崭露头角，尤其在古装剧和历史剧中塑造了多个令人印象深刻的角色。</p>
+                    <p>除了表演，刘端端还涉足音乐创作领域，为多部影视作品创作并演唱主题曲，展现了多才多艺的一面。</p>
+                    
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <span>出生日期: 1986年6月4日</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>毕业院校: 中央戏剧学院</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>出生地: 北京</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-film"></i>
+                            <span>代表作品: 《庆余年》《绣春刀2》</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品区域 -->
+    <section class="section works" id="works">
+        <div class="container">
+            <div class="section-title">
+                <h2>影视作品</h2>
+            </div>
+            
+            <div class="work-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="movie">电影</button>
+                <button class="filter-btn" data-filter="tv">电视剧</button>
+                <button class="filter-btn" data-filter="theater">话剧</button>
+            </div>
+            
+            <div class="work-grid">
+                <!-- 作品项 1 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2019</div>
+                        <img src='images/7.jpg' alt="庆余年">
+                    </div>
+                    <div class="work-content">
+                        <h3>庆余年</h3>
+                        <span class="role">饰演: 二皇子李承泽</span>
+                        <p>在古装权谋剧中饰演心思缜密、性格复杂的二皇子，凭借出色的演技获得观众广泛认可。</p>
+                    </div>
+                </div>
+                
+                <!-- 作品项 2 -->
+                <div class="work-item" data-category="movie">
+                    <div class="work-image">
+                        <div class="work-year">2017</div>
+                        <img src='images/绣春刀.jpg' alt="绣春刀II：修罗战场">
+                    </div>
+                    <div class="work-content">
+                        <h3>绣春刀II：修罗战场</h3>
+                        <span class="role">饰演: 信王朱由检</span>
+                        <p>在武侠动作电影中饰演年轻时期的崇祯皇帝，展现了角色在权力斗争中的复杂心理。</p>
+                    </div>
+                </div>
+                
+                <!-- 作品项 3 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2021</div>
+                        <img src='images/风起洛阳.jpg' alt="风起洛阳">
+                    </div>
+                    <div class="work-content">
+                        <h3>风起洛阳</h3>
+                        <span class="role">饰演: 公子楚</span>
+                        <p>在古装悬疑剧中饰演神秘组织首领公子楚，角色神秘莫测，充满魅力。</p>
+                    </div>
+                </div>
+                
+                <!-- 作品项 4 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2025</div>
+                        <img src='images/折腰.jpg' alt="折腰">
+                    </div>
+                    <div class="work-content">
+                        <h3>折腰</h3>
+                        <span class="role">饰演: 魏俨</span>
+                        <p>在此剧中成功塑造了一个极具立体化，性格丰富的人物形象，展现了角色的丰富人物经历。</p>
+                    </div>
+                </div>
+                
+                <!-- 作品项 5 -->
+                <div class="work-item" data-category="movie">
+                    <div class="work-image">
+                        <div class="work-year">2019</div>
+                        <img src='images/八子.jpg' alt="八子">
+                    </div>
+                    <div class="work-content">
+                        <h3>八子</h3>
+                        <span class="role">饰演: 满崽</span>
+                        <p>在战争题材电影中饰演红军战士满崽，展现了革命战士的英勇与牺牲精神。</p>
+                    </div>
+                </div>
+                
+                <!-- 作品项 6 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2017</div>
+                        <img src='images/生逢灿烂的日子.jpg' alt="生逢灿烂的日子">
+                    </div>
+                    <div class="work-content">
+                        <h3>生逢灿烂的日子</h3>
+                        <span class="role">饰演: 郭小洋</span>
+                        <p>在年代剧中饰演郭家老三郭小洋，演绎了角色从青年到中年的成长历程。</p>
+                    </div>
+                </div>
+
+                <!-- 作品项 7 -->
+                <div class="work-item" data-category="theater">
+                    <div class="work-image">
+                        <div class="work-year">2023</div>
+                        <img src='images/红色.jpg' alt="红色">
+                    </div>
+                    <div class="work-content">
+                        <h3>红色</h3>
+                        <span class="role">饰演: 坎</span>
+                        <p>在话剧舞台上饰演坎，演绎了角色的感性、大胆、锋利、尖锐等。</p>
+                    </div>
+                </div>
+
+                <!-- 作品项 8 -->
+                <div class="work-item" data-category="theater">
+                    <div class="work-image">
+                        <div class="work-year">2024</div>
+                        <img src='images/鼓楼那些事儿.jpg' alt="鼓楼那些事儿">
+                    </div>
+                    <div class="work-content">
+                        <h3>鼓楼那些事儿</h3>
+                        <span class="role">饰演: 赵晓海</span>
+                        <p>在话剧中饰演背包法官赵晓海，演绎了一个不同于大众眼中的法官，背着国徽走街串巷，认真工作的法官形象。</p>
+                    </div>
+                </div>
+
+                <!-- 作品项 9 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2021</div>
+                        <img src='images/雪中悍刀行.jpg' alt="雪中悍刀行">
+                    </div>
+                    <div class="work-content">
+                        <h3>雪中悍刀行</h3>
+                        <span class="role">饰演: 赵楷</span>
+                        <p>在电视剧中饰演离阳王朝私生子赵楷，演绎了一个野心勃勃却饱受命运捉弄，但仍坚持走下去的形象。</p>
+                    </div>
+                </div>
+
+                <!-- 作品项 10 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2021</div>
+                        <img src='images/上阳赋.jpg' alt="上阳赋">
+                    </div>
+                    <div class="work-content">
+                        <h3>上阳赋</h3>
+                        <span class="role">饰演: 宋怀恩</span>
+                        <p>在古装剧中饰演萧綦副将，塑造了一个从赤诚少年到野心权臣的人物经历。</p>
+                    </div>
+                </div>
+
+                <!-- 作品项 11 -->
+                <div class="work-item" data-category="tv">
+                    <div class="work-image">
+                        <div class="work-year">2019</div>
+                        <img src='images/我们都要好好的.jpg' alt="我们都要好好的">
+                    </div>
+                    <div class="work-content">
+                        <h3>我们都要好好的</h3>
+                        <span class="role">饰演: 胡楠</span>
+                        <p>在现代情感剧中饰演胡楠，塑造了一个尊重女性、情绪稳定的"理想型男友"形象。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图库区域 -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>艺术风采</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/舞台风采.jpg" alt="舞台风采">
+                    <div class="overlay">
+                        <h3>舞台风采</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/影视剧照.jpg" alt="影视剧照">
+                    <div class="overlay">
+                        <h3>影视剧照</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/媒体采访.jpg" alt="媒体采访">
+                    <div class="overlay">
+                        <h3>媒体采访</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/时尚写真.jpg" alt="时尚写真">
+                    <div class="overlay">
+                        <h3>时尚写真</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/幕后花絮.jpg" alt="幕后花絮">
+                    <div class="overlay">
+                        <h3>幕后花絮</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/慈善活动.jpg" alt="慈善活动">
+                    <div class="overlay">
+                        <h3>慈善活动</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-douban"></i></a>
+            </div>
+            <p class="copyright">© 2023 刘端端网站 | 演员介绍网站</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
